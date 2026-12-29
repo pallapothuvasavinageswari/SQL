@@ -1,0 +1,29 @@
+CREATE TABLE:
+Create table tabname(
+  colname type constraints,
+) 
+
+INSERT:
+2 ways:
+1. INSERT INTO tablename VALUES 
+      (col1val, col2val, col3val), 
+      (col1val, col2val, col3val)
+2. when you want to change the order or number of columns:
+INSERT INTO tablename (col3, col2) VALUES
+      (col3val, col2val),
+      (col3val, col2val)
+
+UPDATE:
+UPDATE tablename SET col1=val, col2=val, ..
+WHERE condition
+
+DELETE:
+DELETE FROM tablename
+WHERE condtion
+
+NOTE:
+1. sql_safe_updates will not allow to update or delete operation without or condition, or condition using a non-key column
+turn of safe updates:
+set sql_safe_updates = 0  (1 to turn on)
+2. if you don't write a condition, update or delete operation perfoms on all rows
+
